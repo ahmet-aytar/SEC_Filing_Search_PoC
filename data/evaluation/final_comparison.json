@@ -1,0 +1,775 @@
+{
+  "timestamp": "2025-11-05T23:52:05.778525",
+  "with_metadata_filtering": [
+    {
+      "query": "Extract paragraphs about cybersecurity governance or incident response plans",
+      "answer": "# Cybersecurity Governance and Incident Response Analysis\n\n## Overview\nBased on Apple Inc.'s 2024 Form 10-K filing, the company provides comprehensive disclosure regarding its cybersecurity governance structure and incident response capabilities under **Item 1C. Cybersecurity**.\n\n---\n\n## Management Structure and Leadership\n\n### Head of Corporate Information Security\nThe Company's cybersecurity program is led by its **Head of Corporate Information Security**, who has overall responsibility for \"identifying, assessing and managing any material risks from cybersecurity threats\" [2]. This individual brings extensive credentials:\n- Over 25 years of cybersecurity industry experience\n- Previous leadership positions at other large technology companies\n- Leading Apple's Information Security team since 2016 [2]\n\n### Information Security Team\nThe Head of Corporate Information Security leads a \"dedicated Information Security team of highly skilled individuals with experience across industries\" [2]. The team's core responsibilities include:\n- Developing and distributing information security policies, standards and procedures\n- Engaging in employee cybersecurity training\n- Implementing security controls\n- Assessing security risk and compliance posture\n- Monitoring and responding to security events\n- Executing security testing and assessments [2]\n\n---\n\n## Incident Response and Coordination\n\n### Cross-Company Coordination\nApple's Information Security team \"coordinates with teams across the Company to prevent, respond to and manage security incidents\" [2]. The company also engages third parties \"as appropriate, to assess, test or otherwise assist with aspects of its security processes and incident response\" [2].\n\n### Incident Management Process\nThe company maintains formalized processes to:\n- **Log** cybersecurity incidents\n- **Track** incidents across the Company and its suppliers\n- **Address** security events\n- **Escalate** incidents for further assessment\n- **Report** incidents, as appropriate, to senior management and the Audit and Finance Committee [2]\n\n### Supply Chain Security\nA dedicated **Supplier Trust team** specifically \"manages information security risks the Company is exposed to through its supplier relationships\" [2].\n\n---\n\n## Board Oversight and Governance\n\n### Audit and Finance Committee Role\nThe Audit Committee has primary responsibility for cybersecurity oversight and:\n- Assists the Board in oversight and monitoring of cybersecurity matters\n- Regularly reviews and discusses cybersecurity risks with management\n- Receives updates regarding cybersecurity incidents \"as necessary\"\n- Engages with multiple executives including the Head of Corporate Information Security, General Counsel, and Heads of Compliance and Business Conduct, Business Assurance, and Internal Audit [2]\n\n### Board Reporting\nThe Chair of the Audit Committee \"regularly reports the substance of such reviews and discussions to the Board, as necessary, and recommends to the Board such actions as the Audit Committee deems appropriate\" [2].\n\n---\n\n## Enterprise Risk Management Integration\n\nApple's cybersecurity risk management is integrated into its broader enterprise framework. The company's \"enterprise risk management program is designed to identify, assess, and monitor the Company's business risks, including financial, operational, compliance and reputational risks, and reflects management's assessment of cybersecurity risks\" [2].\n\n---\n\n## Risk Disclosures\n\n### IT System Failures and Network Disruptions\nThe company acknowledges in its risk factors that it is \"dependent on complex information technology systems and are exposed to information technology system failures or network disruptions caused by natural disasters, accidents, power disruptions, telecommunications failures, acts of terrorism or war, computer viruses, physical or electronic break-ins, **ransomware or other cybersecurity incidents**, or other events or disruptions\" [7].\n\nThe company notes that \"system upgrades, redundancy and other continuity measures may be ineffective or inadequate\" and such failures could adversely impact business by \"preventing access to the Company's online services, interfering with customer transactions or impeding the manufacturing and shipping of the Company's products\" [7].\n\n### Confidential Information Protection\nApple acknowledges that despite \"significant resources to systems and data security, including through the use of encryption and other security measures,\" these measures \"cannot provide absolute security, and losses or unauthorized access to or releases of confidential information occur and could materially adversely affect the Company's business, reputation, results of operations and financial condition\" [7].\n\n### Third-Party Risk\nThe company recognizes supply chain cybersecurity risks, noting it \"relies on global suppliers that are also exposed to **ransomware and other malicious attacks** that can disrupt business operations\" [7]. While Apple \"takes steps to secure confidential information that is provided to or accessible by third parties,\" it acknowledges that \"such measures are not always effective and losses or unauthorized access to, or releases of, confidential information occur\" [7].\n\n---\n\n## Key Observations\n\n1. **Structured Governance**: Apple has established a clear cybersecurity governance hierarchy from operational management through board oversight\n2. **Experienced Leadership**: The 25+ years of industry experience demonstrates commitment to senior cybersecurity expertise\n3. **Comprehensive Scope**: The program addresses internal operations, employee training, supplier risks, and incident response\n4. **Board Engagement**: Regular interaction between security leadership and the Audit Committee ensures executive-level visibility\n5. **Risk Acknowledgment**: The company transparently discloses that despite robust measures, cybersecurity incidents can and do occur\n\nThe disclosure demonstrates compliance with SEC cybersecurity disclosure requirements while providing stakeholders with meaningful insight into Apple's cybersecurity governance framework and incident response capabilities.",
+      "num_chunks": 10,
+      "query_time": 38.36242485046387,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8159375930769001,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Sections describing dividend policy changes or capital allocation strategy",
+      "answer": "# Dividend Policy Changes and Capital Allocation Strategy - Apple Inc.\n\nBased on Apple Inc.'s 2024 Form 10-K filing, here is a comprehensive overview of the company's dividend policy and capital allocation strategy:\n\n## Capital Return Program Overview\n\n**Dividend Policy:**\nApple maintains a clear policy of returning capital to shareholders through regular dividends with planned annual increases. As of September 28, 2024, the quarterly cash dividend was $0.25 per share [1]. The company explicitly states: \"**The Company intends to increase its dividend on an annual basis, subject to declaration by the Board**\" [1].\n\n**Recent Dividend Action:**\nIn May 2024, Apple raised its quarterly dividend from $0.24 to $0.25 per share, representing approximately a 4% increase [1].\n\n## Share Repurchase Program\n\n**2024 Authorization:**\nIn May 2024, Apple announced a **new share repurchase program of up to $110 billion** [1]. This represents a significant commitment to returning capital to shareholders, though the program does not obligate the company to acquire a minimum amount of shares [1].\n\n**2024 Execution:**\nDuring fiscal year 2024, Apple demonstrated aggressive capital return through:\n- **$95.0 billion** in common stock repurchases [1]\n- **$15.2 billion** in dividends and dividend equivalents paid [1]\n- Total capital returned: **$110.2 billion**\n\n## Historical Capital Return Pattern\n\nThe Consolidated Statements of Shareholders' Equity reveal consistent capital allocation over three years [3]:\n\n**Dividends Declared per Share:**\n- 2024: $0.98\n- 2023: $0.94\n- 2022: $0.90\n\n**Common Stock Repurchased:**\n- 2024: $95.8 billion\n- 2023: $77.0 billion\n- 2022: $90.2 billion\n\n## Cash Flow Impact\n\nThe Consolidated Statements of Cash Flows show the financing activities related to capital allocation [5]:\n\n**Fiscal Year 2024:**\n- Payments for dividends: $(15.2) billion\n- Repurchases of common stock: $(94.9) billion\n- Total cash used in financing activities: $(122.0) billion\n\n## Liquidity Position Supporting Capital Allocation\n\nApple's strong liquidity position enables its robust capital return program. As of September 28, 2024 [1]:\n- **Unrestricted cash, cash equivalents and marketable securities: $140.8 billion**\n- The company believes this balance, along with operating cash flow and debt market access, \"will be sufficient to satisfy its cash requirements and capital return program over the next 12 months and beyond\"\n\n## Strategic Approach\n\nThe company's capital allocation strategy balances multiple priorities while maintaining financial flexibility:\n\n1. **Ongoing Dividend Growth**: Commitment to annual increases subject to Board approval\n2. **Opportunistic Buybacks**: Large authorization providing flexibility without minimum requirements\n3. **Strong Liquidity**: Maintaining substantial cash reserves while returning capital\n4. **Debt Utilization**: Continued access to debt markets as part of overall capital structure\n\nThis dual approach of dividends and repurchases demonstrates Apple's confidence in generating sustained cash flows while providing multiple mechanisms for shareholder returns. The scale of the 2024 program\u2014$110 billion in new repurchase authorization combined with dividend increases\u2014represents one of the largest corporate capital return commitments in the market.",
+      "num_chunks": 10,
+      "query_time": 22.371392965316772,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8589609091740446,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Disclosures referencing human-rights due diligence in supply chains",
+      "answer": "# Analysis of Human Rights Due Diligence Disclosures in Apple's Supply Chain\n\nBased on the retrieved SEC filing documents from Apple Inc.'s 2024 Form 10-K, the company makes **limited direct references** to human rights due diligence in its supply chains. Here are the key findings:\n\n## Supplier Code of Conduct References\n\nApple acknowledges the existence of supplier standards and potential violations:\n\n**\"While the Company relies on its partners to adhere to its supplier code of conduct, violations of the supplier code of conduct occur from time to time and can materially adversely affect the Company's business, reputation, results of operations and financial condition.\"** [2]\n\nThis statement appears multiple times in the risk factors section, indicating that Apple:\n- Has an established supplier code of conduct\n- Acknowledges that violations occur periodically\n- Recognizes material business risks from such violations\n\n## Working Environment Requirements\n\nThe filing mentions specific supplier obligations regarding working conditions:\n\n**\"While the Company's suppliers are required to maintain safe working environments and operations, an industrial accident could occur and could result in serious injuries or loss of life, disruption to the Company's business, and harm to the Company's reputation.\"** [1]\n\nThis disclosure confirms Apple requires suppliers to maintain safe working environments but frames it primarily as an operational and reputational risk.\n\n## ESG Considerations and Reporting Obligations\n\nApple addresses broader social governance expectations:\n\n**\"Many governments, regulators, investors, employees, customers and other stakeholders are increasingly focused on environmental, social and governance considerations relating to businesses, including climate change and greenhouse gas emissions, human and civil rights, and diversity, equity and inclusion.\"** [9]\n\nThe company acknowledges:\n- Stakeholder focus on human and civil rights\n- Public statements about ESG goals and initiatives\n- Risks from failure to achieve announced goals or meet stakeholder expectations\n- Potential legal and regulatory proceedings related to ESG matters\n\n## Notable Limitations\n\nThe filing does **not** include:\n- Detailed descriptions of human rights due diligence processes\n- Specific metrics on supplier audits or compliance rates\n- References to international frameworks (e.g., UN Guiding Principles on Business and Human Rights)\n- Details about remediation mechanisms for human rights violations\n- Specific disclosures about forced labor, child labor, or other human rights risks\n\n## Context\n\nApple's supply chain is described as **\"large and complex\"** with the **\"majority of the Company's supplier facilities, including manufacturing and assembly sites, are located outside the U.S.\"** [1], primarily in **\"China mainland, India, Japan, South Korea, Taiwan and Vietnam\"** [2]. Given this global footprint, the limited human rights due diligence disclosure in the 10-K is notable.\n\n## Conclusion\n\nApple's 2024 Form 10-K contains only **indirect and risk-focused references** to human rights due diligence. The company acknowledges having a supplier code of conduct and safety requirements but does not provide substantive detail about due diligence processes, monitoring mechanisms, or human rights performance metrics. The disclosures focus primarily on potential business risks from supplier violations rather than proactive human rights management approaches.\n\nFor more comprehensive information on Apple's human rights due diligence, the filing directs stakeholders to **\"information on environmental, social and governance matters\"** available on the company's corporate website [1][5], which is not incorporated by reference into the SEC filing.",
+      "num_chunks": 10,
+      "query_time": 27.117130041122437,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.9003388877345033,
+        "context_precision": 0.0,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Descriptions of material weakness remediation in internal controls",
+      "answer": "# Material Weakness Remediation in Internal Controls - Analysis\n\nBased on the retrieved SEC filing documents, I have conducted a comprehensive review of Apple Inc.'s 2024 Form 10-K. Here are my findings:\n\n## Key Finding: No Material Weaknesses Identified\n\n**Apple Inc. reported NO material weaknesses in internal controls over financial reporting as of September 28, 2024.** [1][2]\n\n### Internal Control Opinion\n\nErnst & Young LLP, Apple's independent registered public accounting firm, issued an **unqualified (clean) opinion** stating:\n\n> \"In our opinion, Apple Inc. (the \"Company\") maintained, in all material respects, effective internal control over financial reporting as of September 28, 2024, based on the COSO criteria.\" [1][2]\n\n### Management's Assessment\n\nManagement's evaluation concluded that:\n- The Company's **disclosure controls and procedures were effective** as of September 28, 2024 [1][2]\n- Internal control over financial reporting was **effective** as of September 28, 2024 [2]\n- There were **no changes in internal control over financial reporting during the fourth quarter of 2024** that materially affected, or are reasonably likely to materially affect, the Company's internal control over financial reporting [2]\n\n## Framework and Methodology\n\nApple's internal controls are designed and evaluated based on:\n- **COSO 2013 Framework** (Committee of Sponsoring Organizations of the Treadway Commission) [1][2]\n- Standards of the Public Company Accounting Oversight Board (PCAOB) [1][2]\n\n## Internal Control Components\n\nThe filing details that Apple's internal control system includes policies and procedures that [2]:\n\n1. **Record Maintenance**: Pertain to maintenance of records that accurately and fairly reflect transactions and asset dispositions\n2. **Transaction Recording**: Provide reasonable assurance that transactions are recorded per GAAP and expenditures are properly authorized\n3. **Asset Protection**: Provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of assets\n\n## Absence of Remediation Discussion\n\n**Critical Point**: Since no material weaknesses were identified in the current or prior periods referenced in this filing, there are **no descriptions of material weakness remediation efforts** in Apple's 2024 Form 10-K. [1][2]\n\nThe filing explicitly states under \"Changes in Internal Control over Financial Reporting\":\n> \"There were no changes in the Company's internal control over financial reporting during the fourth quarter of 2024, which were identified in connection with management's evaluation required by paragraph (d) of Rules 13a-15 and 15d-15 under the Exchange Act, that have materially affected, or are reasonably likely to materially affect, the Company's internal control over financial reporting.\" [2]\n\n## Conclusion\n\nApple Inc.'s 2024 Form 10-K contains **no material weakness remediation descriptions** because the company maintained effective internal controls throughout the reporting period with no material weaknesses identified. This represents a strong control environment with no identified deficiencies requiring remediation actions.",
+      "num_chunks": 10,
+      "query_time": 21.526630878448486,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8352916849633628,
+        "context_precision": 0.0,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Find where companies mention AI ethics or responsible AI in filings",
+      "answer": "# Analysis of AI Ethics and Responsible AI Mentions in SEC Filings\n\nBased on my review of the retrieved Apple Inc. 10-K filing (2024), I found limited but noteworthy references to AI ethics and responsible AI considerations:\n\n## Key Findings\n\n### 1. **Ethical and Legal Considerations for AI Technologies**\n\nApple acknowledges that expanding use of AI technologies requires navigating \"new legal, regulatory and ethical considerations.\" Specifically, the filing states:\n\n*\"These risks and costs may increase as the Company's products and services are introduced into specialized applications, including health and financial services, or as the Company expands the use of technologies, such as machine learning and artificial intelligence features, and must navigate new legal, regulatory and ethical considerations relating to such technologies.\"* [2][6]\n\nThis language appears in the Risk Factors section, indicating Apple recognizes AI ethics as a material business risk.\n\n### 2. **AI Safety Risks**\n\nThe company directly addresses potential harms from AI features:\n\n*\"The introduction of new and complex technologies, such as artificial intelligence features, can increase these and other safety risks, including exposing users to harmful, inaccurate or other negative content and experiences.\"* [4]\n\nThis demonstrates awareness of content safety and accuracy concerns associated with AI systems.\n\n### 3. **Regulatory Compliance Context**\n\nApple mentions that it is subject to \"complex and changing laws and regulations\" covering \"machine learning and artificial intelligence\" among other subjects [2][6]. The filing notes that compliance requirements may increase as the company expands AI technologies and must address associated ethical considerations.\n\n## Notable Absences\n\nThe filing does **not** include:\n\n- Specific AI ethics principles or frameworks\n- Details about responsible AI governance structures\n- Mention of AI fairness, transparency, or accountability programs\n- References to AI ethics review boards or oversight mechanisms\n- Specific commitments to responsible AI development practices\n\n## Context and Implications\n\nApple frames AI ethics primarily through a **risk management lens** rather than as a proactive commitment or competitive advantage. The mentions appear in sections discussing:\n\n- Legal and regulatory compliance risks [2][6]\n- Product quality and safety concerns [4]\n- Potential liabilities and increased costs [2]\n\nThis suggests the company views AI ethics considerations more as compliance obligations and risk mitigation requirements rather than highlighting them as differentiating features of their AI strategy.\n\n## Conclusion\n\nWhile Apple's 2024 10-K filing acknowledges the importance of navigating \"ethical considerations\" related to AI and machine learning technologies, the disclosure is relatively limited and cautious. The company recognizes potential risks including user exposure to harmful content and the need to comply with evolving regulations, but does not elaborate on specific responsible AI programs, principles, or governance structures. This minimal disclosure may reflect either a conservative approach to competitive information or an evolving internal framework for responsible AI that has not yet been fully formalized in public disclosures.",
+      "num_chunks": 10,
+      "query_time": 24.704734086990356,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Examples of data-privacy risk language referencing GDPR or CCPA",
+      "answer": "# Data Privacy Risk Language Referencing GDPR or CCPA\n\nBased on my review of the retrieved Apple Inc. 10-K filing from November 1, 2024, I found **limited specific references** to GDPR or CCPA by name. However, the filing contains substantial data privacy risk disclosure language that implicitly covers these regulations.\n\n## Key Data Privacy Risk Disclosures\n\n### General Data Protection Framework\n\nApple describes its exposure to data privacy regulations in broad terms:\n\n**\"The Company is subject to an increasing number of federal, state and international laws relating to the collection, use, retention, security and transfer of various types of personal information.\"** [1]\n\nThe filing emphasizes that:\n- These laws apply to both third-party transactions and internal data transfers among Apple's international subsidiaries\n- **\"Several jurisdictions have passed laws in this area, and additional jurisdictions are considering imposing additional restrictions or have laws that are pending\"** [1]\n- Laws \"continue to develop and may be inconsistent from jurisdiction to jurisdiction\" [1]\n\n### Compliance Costs and Penalties\n\nApple acknowledges significant business impacts:\n\n- **\"Complying with emerging and changing requirements causes the Company to incur substantial costs and has required and may in the future require the Company to change its business practices\"** [1]\n- **\"Noncompliance could result in significant penalties or legal liability\"** [1]\n- Penalties could include \"ongoing audit requirements and significant legal liability\" in addition to reputational impacts [1]\n\n### Sensitive Data Categories\n\nThe filing specifically addresses heightened requirements for certain data types that align with GDPR/CCPA classifications:\n\n**\"The Company is also subject to specific obligations relating to information considered sensitive under applicable laws, such as health data, financial data and biometric data.\"** [1]\n\nThese sensitive data categories are subject to:\n- Additional privacy, security, and breach notification requirements\n- Government audits of compliance\n- Potential litigation, government investigations, investigatory expenses, and significant fees or fines for non-compliance [1]\n\n### Payment Card Data\n\nApple also discloses payment card industry compliance requirements:\n\n**\"Under payment card rules and obligations, if cardholder information is potentially compromised, the Company can be liable for associated investigatory expenses and can also incur significant fees or fines if it fails to follow payment card industry data security standards.\"** [1]\n\nThe company notes it could face increased transaction costs or lose the ability to process payment cards entirely for non-compliance [1].\n\n## Notable Absence\n\n**The filing does NOT explicitly mention \"GDPR\" (General Data Protection Regulation) or \"CCPA\" (California Consumer Privacy Act) by name** in any of the retrieved sections. This represents a strategic choice to use broader, principles-based language that encompasses these and other evolving privacy regulations globally rather than calling out specific statutes.\n\nThis approach allows Apple to describe regulatory risk without being tied to specific jurisdictions, which may be preferable given the company's global operations and the rapidly evolving nature of privacy law across multiple jurisdictions [1].",
+      "num_chunks": 10,
+      "query_time": 28.844208240509033,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.0,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    }
+  ],
+  "without_metadata_filtering": [
+    {
+      "query": "Extract paragraphs about cybersecurity governance or incident response plans",
+      "answer": "# Cybersecurity Governance and Incident Response Plans - Apple Inc.\n\nBased on Apple Inc.'s 10-K filing dated November 1, 2024, here is a comprehensive summary of their cybersecurity governance and incident response plans:\n\n## Management Structure and Leadership\n\nApple's cybersecurity program is led by the **Head of Corporate Information Security**, who has overall responsibility for identifying, assessing, and managing material risks from cybersecurity threats [2]. This leader brings extensive credentials:\n- Over 25 years of experience in the cybersecurity industry\n- Previous leadership positions at other large technology companies\n- Has led Apple's Information Security team since 2016 [2]\n\n## Information Security Team Organization\n\nThe Head of Corporate Information Security leads a **dedicated Information Security team** composed of highly skilled individuals with cross-industry experience. This team's responsibilities include [2]:\n\n- Developing and distributing information security policies, standards, and procedures\n- Engaging in employee cybersecurity training\n- Implementing security controls\n- Assessing security risk and compliance posture\n- Monitoring and responding to security events\n- Executing security testing and assessments\n\n## Incident Response Framework\n\nApple has established comprehensive processes for managing cybersecurity incidents [2]:\n\n- **Logging and tracking** of cybersecurity incidents across the Company and its suppliers\n- **Coordination** between the Information Security team and teams across the Company to prevent, respond to, and manage security incidents\n- **Escalation procedures** for further assessment of incidents\n- **Reporting mechanisms** to senior management and the Audit and Finance Committee of the Board\n- **Third-party engagement** as appropriate to assess, test, or assist with aspects of security processes and incident response\n\n## Supply Chain Security\n\nApple maintains a **dedicated Supplier Trust team** that specifically manages information security risks the Company is exposed to through its supplier relationships [2].\n\n## Board-Level Oversight\n\nThe **Audit and Finance Committee** of the Board provides oversight of cybersecurity matters [2]:\n\n- Regularly reviews and discusses the Company's cybersecurity risks with management\n- Receives presentations from the Head of Corporate Information Security, General Counsel, and Heads of Compliance and Business Conduct, Business Assurance, and Internal Audit\n- Receives updates regarding cybersecurity incidents as necessary\n- The Chair of the Audit Committee regularly reports to the full Board and recommends appropriate actions\n\n## Enterprise Risk Management Integration\n\nApple's **enterprise risk management program** is designed to identify, assess, and monitor the Company's business risks, including financial, operational, compliance, and reputational risks. This program specifically reflects management's assessment of cybersecurity risks [2].\n\n## Risk Acknowledgment\n\nThe Company acknowledges in its risk factors that it is exposed to various cybersecurity threats [7]:\n\n- Information technology system failures and network disruptions caused by \"computer viruses, physical or electronic break-ins, ransomware or other cybersecurity incidents\" [7]\n- Risks of unauthorized access to or releases of confidential information, including personal information\n- Exposure to ransomware and other malicious attacks through global suppliers [7]\n\nThe Company notes that \"these measures cannot provide absolute security, and losses or unauthorized access to or releases of confidential information occur and could materially adversely affect the Company's business, reputation, results of operations and financial condition\" [7].\n\nThis disclosure demonstrates a mature, multi-layered approach to cybersecurity governance with clear lines of responsibility, established incident response procedures, and direct board-level oversight.",
+      "num_chunks": 10,
+      "query_time": 23.748162031173706,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8693743018707281,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Sections describing dividend policy changes or capital allocation strategy",
+      "answer": "# Comprehensive Analysis: Dividend Policy Changes and Capital Allocation Strategy\n\nBased on Apple Inc.'s 2024 Form 10-K filing, here is a detailed analysis of the company's dividend policy and capital allocation strategy:\n\n## Capital Return Program Overview\n\nApple maintains an active **Capital Return Program** that encompasses both dividends and share repurchases [1]. The program demonstrates the company's commitment to returning value to shareholders while maintaining operational flexibility.\n\n### Current Dividend Policy\n\n**Dividend Details:**\n- **Current quarterly dividend**: $0.25 per share as of September 28, 2024 [1]\n- **Recent increase**: Raised from $0.24 to $0.25 per share beginning in May 2024 [1]\n- **Future policy**: \"The Company intends to increase its dividend on an annual basis, subject to declaration by the Board\" [1]\n\n**Historical Dividend Progression:**\n- FY 2024: $0.98 per share (annual) [2]\n- FY 2023: $0.94 per share (annual) [2]\n- FY 2022: $0.90 per share (annual) [2]\n\nThis shows consistent annual increases of approximately 4% year-over-year, demonstrating Apple's commitment to steady dividend growth.\n\n### Share Repurchase Program\n\n**Recent Authorization:**\nIn May 2024, Apple announced a **new share repurchase program of up to $110 billion** [1], one of the largest buyback programs in corporate history.\n\n**Program Characteristics:**\n- The program does not obligate the Company to acquire a minimum amount of shares [1]\n- Provides flexibility to adjust repurchases based on market conditions and capital needs\n\n**FY 2024 Execution:**\n- **$95.0 billion** in common stock repurchased [1]\n- **$15.2 billion** paid in dividends and dividend equivalents [1]\n- **Total capital returned**: $110.2 billion in fiscal 2024\n\n### Three-Year Capital Return Trends\n\nBased on the Consolidated Statements of Shareholders' Equity [2] and Cash Flows [4]:\n\n| Fiscal Year | Stock Repurchases | Dividends Paid | Total Return |\n|-------------|------------------|----------------|--------------|\n| 2024 | $95.0B | $15.2B | $110.2B |\n| 2023 | $77.0B | $15.0B | $92.0B |\n| 2022 | $90.2B | $14.8B | $105.0B |\n\nThis demonstrates Apple's sustained commitment to aggressive capital returns, with total shareholder returns exceeding $100 billion in two of the three years.\n\n## Capital Allocation Strategy Philosophy\n\n### Liquidity Position\n\nApple maintains substantial financial flexibility:\n- **Cash, cash equivalents, and marketable securities**: $140.8 billion as of September 28, 2024 [1]\n- The company believes these balances, \"along with cash generated by ongoing operations and continued access to debt markets, will be sufficient to satisfy its cash requirements and capital return program over the next 12 months and beyond\" [1]\n\n### Competing Cash Requirements\n\nWhile returning capital to shareholders, Apple also manages significant contractual obligations [1][6]:\n\n**Major Cash Commitments:**\n- **Debt obligations**: $97.3 billion in fixed-rate notes outstanding [1]\n- **Commercial paper**: $10.0 billion outstanding [1]\n- **Manufacturing purchase obligations**: $53.0 billion [1]\n- **Lease obligations**: $15.6 billion [1]\n- **Tax-related payments**: $32.3 billion combined for deemed repatriation tax and State Aid Decision [1]\n\n### Operating Cash Flow Strength\n\nApple's ability to sustain its capital return program is supported by strong operational performance:\n- **FY 2024 cash from operations**: $118.3 billion [4]\n- **FY 2023 cash from operations**: $110.5 billion [4]\n- **FY 2022 cash from operations**: $122.2 billion [4]\n\nThe company generates sufficient operating cash flow to fund both its substantial capital return program and operational requirements without compromising financial stability.\n\n## Key Strategic Observations\n\n1. **Balanced Approach**: Apple balances aggressive share repurchases (86% of capital returned) with steady dividend growth (14% of capital returned) [1]\n\n2. **Predictable Dividend Growth**: The explicit intention to increase dividends annually provides shareholders with income visibility [1]\n\n3. **Flexible Repurchases**: The non-obligatory nature of the buyback program allows management to adjust based on market conditions and valuation [1]\n\n4. **Financial Strength**: With $140.8 billion in liquid assets and strong operating cash flows exceeding $118 billion annually, Apple can sustain these programs while meeting operational needs [1][4]\n\n5. **Debt-Funded Returns**: Despite strong cash generation, Apple utilizes debt markets to optimize its capital structure and tax efficiency while maintaining substantial offshore cash holdings [1]\n\nThis comprehensive capital allocation strategy reflects Apple's mature business model, strong cash generation capabilities, and commitment to shareholder value while maintaining flexibility for strategic investments and operational requirements.",
+      "num_chunks": 10,
+      "query_time": 27.12853503227234,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.7596393949862867,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Disclosures referencing human-rights due diligence in supply chains",
+      "answer": "# Analysis of Human Rights Due Diligence Disclosures in Apple Inc.'s Supply Chain\n\nBased on the retrieved SEC filing documents from Apple Inc.'s 2024 Form 10-K, the following information addresses human rights due diligence in supply chains:\n\n## Key Supply Chain Due Diligence Disclosures\n\n### Supplier Code of Conduct References\n\nApple acknowledges the importance of ethical supply chain practices through specific mentions of its **supplier code of conduct**. The company states:\n\n> \"While the Company relies on its partners to adhere to its supplier code of conduct, violations of the supplier code of conduct occur from time to time and can materially adversely affect the Company's business, reputation, results of operations and financial condition.\" [2][5]\n\nThis disclosure appears in the Risk Factors section, indicating that supplier code violations are considered material risks to the business.\n\n### Workplace Safety Requirements\n\nThe company requires suppliers to maintain safe working environments:\n\n> \"While the Company's suppliers are required to maintain safe working environments and operations, an industrial accident could occur and could result in serious injuries or loss of life, disruption to the Company's business, and harm to the Company's reputation.\" [2]\n\n## Environmental, Social and Governance (ESG) Commitments\n\n### Broad ESG Statement\n\nApple acknowledges stakeholder focus on human rights matters:\n\n> \"Many governments, regulators, investors, employees, customers and other stakeholders are increasingly focused on environmental, social and governance considerations relating to businesses, including climate change and greenhouse gas emissions, **human and civil rights**, and diversity, equity and inclusion.\" [6]\n\nThe company recognizes that failure to meet ESG expectations could result in:\n- Legal and regulatory proceedings\n- Reputational harm\n- Material adverse effects on business and financial condition [6]\n\n## Supply Chain Oversight Structure\n\n### Manufacturing Concentration and Control\n\nApple discloses significant reliance on outsourced manufacturing:\n\n- **Substantially all manufacturing** is performed by outsourcing partners located primarily in China mainland, India, Japan, South Korea, Taiwan and Vietnam [2][5]\n- Manufacturing is concentrated with \"a small number of outsourcing partners, often in single locations\" [2][5]\n- The company has \"reduced direct control over production and distribution\" due to outsourcing arrangements [2][5]\n\n### Limited Direct Control Acknowledgment\n\nThe filing explicitly states:\n\n> \"Such diminished control has from time to time and may in the future have an adverse effect on the quality or quantity of products manufactured or services provided\" [5]\n\n## Notable Limitations\n\n### No Detailed Due Diligence Process Disclosure\n\nThe retrieved documents **do not contain specific disclosures** regarding:\n- Formal human rights due diligence methodologies\n- Supplier audit procedures or frequency\n- Remediation processes for violations\n- Metrics on supplier compliance rates\n- Training programs for suppliers on human rights standards\n- Grievance mechanisms for workers in the supply chain\n\n### Risk-Focused Rather Than Program-Focused\n\nThe human rights and supply chain references appear primarily in the **Risk Factors** section rather than as positive disclosures about due diligence programs. This suggests the company is meeting minimum disclosure requirements about risks rather than voluntarily providing comprehensive information about its human rights due diligence processes.\n\n## Conclusion\n\nWhile Apple Inc.'s 2024 Form 10-K acknowledges the existence of a supplier code of conduct and recognizes human rights as an important ESG consideration, **the filing contains limited specific information about human rights due diligence processes in the supply chain**. The disclosures focus primarily on risk factors and potential negative impacts rather than detailed descriptions of proactive due diligence programs, assessment methodologies, or performance metrics related to human rights in the supply chain.",
+      "num_chunks": 10,
+      "query_time": 25.90744400024414,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Descriptions of material weakness remediation in internal controls",
+      "answer": "# Analysis of Material Weakness Remediation in Internal Controls\n\nBased on my review of the Apple Inc. 10-K filing (2024-11-01), I found **no descriptions of material weakness remediation in internal controls**. Here are my key findings:\n\n## Internal Control Assessment\n\n**Current Status - Effective Controls:**\nApple Inc. received an **unqualified opinion** on its internal control over financial reporting as of September 28, 2024. Ernst & Young LLP, the company's independent auditor, stated: \"In our opinion, Apple Inc. (the \"Company\") maintained, in all material respects, effective internal control over financial reporting as of September 28, 2024, based on the COSO criteria\" [1][2].\n\n## Management's Conclusion\n\nManagement concluded that \"its internal control over financial reporting was effective as of September 28, 2024 to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements in accordance with GAAP\" [2].\n\n## Changes in Internal Controls\n\nSignificantly, Apple reported **no material changes** requiring remediation:\n\n\"There were no changes in the Company's internal control over financial reporting during the fourth quarter of 2024, which were identified in connection with management's evaluation required by paragraph (d) of Rules 13a-15 and 15d-15 under the Exchange Act, that have materially affected, or are reasonably likely to materially affect, the Company's internal control over financial reporting\" [2].\n\n## Key Observations\n\n1. **No Material Weaknesses Identified:** The filing contains no discussion of any material weaknesses in internal controls, either current or previously remediated [1][2].\n\n2. **Clean Audit Opinion:** The auditor's report confirms effective controls without any qualifications or exceptions [1][2].\n\n3. **No Remediation Activities:** Since no material weaknesses were identified or existed, there are no remediation efforts to describe in the filing.\n\n4. **Disclosure Controls Effective:** The company's disclosure controls and procedures were also concluded to be effective as of September 28, 2024 [1][2].\n\n**Conclusion:** Apple Inc.'s 2024 Form 10-K does not contain any descriptions of material weakness remediation because the company did not identify any material weaknesses in its internal control over financial reporting during the fiscal year.",
+      "num_chunks": 10,
+      "query_time": 14.718920946121216,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.8935488165720148,
+        "context_precision": 0.0,
+        "context_recall": 1.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Find where companies mention AI ethics or responsible AI in filings",
+      "answer": "# Analysis of AI Ethics and Responsible AI Mentions in SEC Filings\n\n## Overview\n\nBased on the retrieved document chunks from Apple Inc.'s 2024 Form 10-K filing (dated November 1, 2024), the company does make references to AI-related ethical and regulatory considerations, though the language is primarily focused on compliance and risk rather than explicit \"AI ethics\" or \"responsible AI\" frameworks.\n\n## Key Findings\n\n### 1. **Regulatory and Legal Considerations for AI Technologies**\n\nApple acknowledges that the expansion of machine learning and artificial intelligence features creates new legal, regulatory, and **ethical considerations** that the company must navigate:\n\n- **Direct mention of ethical considerations**: \"These risks and costs may increase as the Company's products and services are introduced into specialized applications, including health and financial services, or as the Company expands the use of technologies, such as machine learning and artificial intelligence features, and must navigate new legal, regulatory and **ethical considerations** relating to such technologies.\" [2]\n\n- This same language is repeated in multiple risk factor sections, indicating its importance to the company's risk assessment [8]\n\n### 2. **Regulatory Compliance Framework**\n\nApple describes being subject to complex and evolving regulations specifically around AI:\n\n- \"The Company's global operations are subject to complex and changing laws and regulations on subjects, including antitrust; privacy, data security and data localization; consumer protection; advertising, sales, billing and e-commerce; financial services and technology; product liability; intellectual property ownership and infringement; digital platforms; **machine learning and artificial intelligence**...\" [2, 8]\n\n### 3. **Risk Management Approach**\n\nThe company frames AI-related concerns within its broader risk management context:\n\n- Compliance with AI-related laws and regulations is described as \"onerous and expensive\" [2, 8]\n- New laws and regulations can create \"uncertainty about how such laws and regulations will be interpreted and applied\" [2]\n- The company has \"implemented policies and procedures designed to ensure compliance with applicable laws and regulations\" [2]\n\n## Notable Absences\n\nWhile Apple acknowledges ethical considerations, the filing does **not** include:\n- Specific AI ethics principles or frameworks\n- Dedicated responsible AI programs or initiatives\n- AI governance structures beyond general compliance\n- Specific commitments to AI fairness, transparency, or accountability\n- Details about AI risk assessment methodologies beyond regulatory compliance\n\n## Context and Implications\n\nThe references to AI ethics appear primarily in the **Risk Factors** section of the 10-K filing, framed as potential sources of:\n- Increased costs [2, 8]\n- Regulatory uncertainty [2, 8]\n- Potential limitations on product offerings [2, 8]\n- Required business practice changes [2, 8]\n\nThis suggests Apple views AI ethics primarily through a **risk mitigation and compliance lens** rather than as a proactive corporate value or competitive differentiator in its public SEC disclosures.\n\n## Conclusion\n\nApple Inc.'s 2024 Form 10-K does mention ethical considerations related to AI and machine learning, but the discussion is limited to acknowledging that the company \"must navigate new legal, regulatory and ethical considerations\" [2, 8] as it expands these technologies. The filing does not provide details about specific responsible AI programs, principles, or governance structures, focusing instead on regulatory compliance and risk management.",
+      "num_chunks": 10,
+      "query_time": 23.834704160690308,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.99999999999,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    },
+    {
+      "query": "Examples of data-privacy risk language referencing GDPR or CCPA",
+      "answer": "# Data Privacy Risk Language Referencing GDPR or CCPA\n\nBased on my review of the retrieved SEC filing chunks from Apple Inc.'s 2024 Form 10-K, I found comprehensive data privacy risk disclosure language, though **GDPR and CCPA are not explicitly mentioned by name** in the provided excerpts. However, the filing contains substantial risk language addressing data protection regulations that would encompass these frameworks.\n\n## Key Data Privacy Risk Disclosures\n\n### General Data Protection Framework\n\nApple's filing includes a dedicated risk factor section titled **\"The Company's business is subject to a variety of U.S. and international laws, rules, policies and other obligations regarding data protection\"** [2]. This section provides the following key language:\n\n**Regulatory Landscape:**\n- \"The Company is subject to an increasing number of federal, state and international laws relating to the collection, use, retention, security and transfer of various types of personal information\" [2]\n- \"In many cases, these laws apply not only to third-party transactions, but also restrict transfers of personal information among the Company and its international subsidiaries\" [2]\n- \"Several jurisdictions have passed laws in this area, and additional jurisdictions are considering imposing additional restrictions or have laws that are pending\" [2]\n\n### Compliance Challenges and Costs\n\n**Inconsistency Across Jurisdictions:**\n- \"These laws continue to develop and may be inconsistent from jurisdiction to jurisdiction\" [2]\n- \"Complying with emerging and changing requirements causes the Company to incur substantial costs and has required and may in the future require the Company to change its business practices\" [2]\n\n**Consequences of Noncompliance:**\n- \"Noncompliance could result in significant penalties or legal liability\" [2]\n- \"Any failure by the Company to comply with these public statements or with federal, state or international privacy or data protection laws and regulations could result in inquiries or proceedings against the Company by governmental entities or others\" [2]\n- \"In addition to reputational impacts, penalties could include ongoing audit requirements and significant legal liability\" [2]\n\n### Sensitive Data Categories\n\nThe filing specifically addresses heightened obligations for certain data types that align with GDPR/CCPA special category data:\n\n**Health, Financial, and Biometric Data:**\n- \"The Company is also subject to specific obligations relating to information considered sensitive under applicable laws, such as **health data, financial data and biometric data**\" [2]\n- \"Health data and financial data are subject to additional privacy, security and breach notification requirements, and the Company is subject to audit by governmental authorities regarding the Company's compliance with these obligations\" [2]\n- \"If the Company fails to adequately comply with these rules and requirements, or if health data or financial data is handled in a manner not permitted by law or under the Company's agreements with healthcare or financial institutions, the Company can be subject to litigation or government investigations\" [2]\n\n**Payment Card Data:**\n- \"Payment card data is also subject to additional requirements. Under payment card rules and obligations, if cardholder information is potentially compromised, the Company can be liable for associated investigatory expenses and can also incur significant fees or fines\" [2]\n\n### Data Security and Breach Risks\n\nThe filing includes extensive language about data security that relates to privacy obligations:\n\n**Unauthorized Access and Breaches:**\n- \"Losses or unauthorized access to or releases of confidential information, including personal information, could subject the Company to significant reputational, financial, legal and operational consequences\" [7]\n- \"The Company devotes significant resources to systems and data security, including through the use of encryption and other security measures intended to protect its systems and data\" [7]\n- \"But these measures cannot provide absolute security, and losses or unauthorized access to or releases of confidential information occur and could materially adversely affect the Company's business, reputation, results of operations and financial condition\" [7]\n\n## Analysis\n\nWhile Apple does not explicitly reference \"GDPR\" or \"CCPA\" by acronym in the provided excerpts, the risk language clearly encompasses these regulations through:\n\n1. **Geographic scope references** to \"international\" and \"federal, state\" laws [2]\n2. **Specific data types** mentioned (health, biometric, financial) that align with GDPR special categories and CCPA sensitive personal information [2]\n3. **Transfer restrictions** between international subsidiaries, consistent with GDPR transfer requirements [2]\n4. **Breach notification requirements** referenced for sensitive data [2]\n5. **Audit requirements** and government investigations as potential consequences [2]\n\nThis approach of describing regulatory obligations generally rather than naming specific statutes is common in SEC filings, as it provides broader coverage and avoids the need to update disclosures each time new privacy laws are enacted.",
+      "num_chunks": 10,
+      "query_time": 30.40142798423767,
+      "metrics": {
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.7031746031658135,
+        "context_recall": 0.0
+      },
+      "citations": [
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        },
+        {
+          "ticker": "AAPL",
+          "filing_type": "10-K",
+          "filing_date": "2024-11-01"
+        }
+      ]
+    }
+  ]
+}
